@@ -1,0 +1,98 @@
+{
+ "MotionSense|within|MLP": {
+  "gap1": {
+   "point": 21.9,
+   "lo": 19.85,
+   "hi": 24.06
+  },
+  "ldp_d07": {
+   "point": -3.262,
+   "lo": -10.354,
+   "hi": 1.966
+  }
+ },
+ "MotionSense|within|ET": {
+  "gap1": {
+   "point": 15.55,
+   "lo": 12.86,
+   "hi": 18.66
+  },
+  "ldp_d07": {
+   "point": -7.004,
+   "lo": -14.184,
+   "hi": -1.067
+  }
+ },
+ "MHEALTH|within|MLP": {
+  "gap1": {
+   "point": 27.45,
+   "lo": 21.31,
+   "hi": 34.0
+  },
+  "ldp_d07": {
+   "point": -18.938,
+   "lo": -33.784,
+   "hi": -4.688
+  }
+ },
+ "MHEALTH|within|ET": {
+  "gap1": {
+   "point": 25.13,
+   "lo": 17.33,
+   "hi": 34.38
+  },
+  "ldp_d07": {
+   "point": -21.387,
+   "lo": -40.815,
+   "hi": -4.931
+  }
+ },
+ "UCI-HAR|within|MLP": {
+  "gap1": {
+   "point": 9.24,
+   "lo": 7.08,
+   "hi": 11.32
+  },
+  "ldp_d07": {
+   "point": 0.164,
+   "lo": -1.844,
+   "hi": 2.197
+  }
+ },
+ "UCI-HAR|within|ET": {
+  "gap1": {
+   "point": 6.38,
+   "lo": 4.44,
+   "hi": 8.77
+  },
+  "ldp_d07": {
+   "point": 0.558,
+   "lo": -1.294,
+   "hi": 2.393
+  }
+ },
+ "MotionSense|cross|MLP": {
+  "gap1": {
+   "point": 15.41,
+   "lo": 11.14,
+   "hi": 19.9
+  },
+  "ldp_d07": {
+   "point": 0.793,
+   "lo": -4.029,
+   "hi": 5.394
+  }
+ },
+ "MotionSense|cross|ET": {
+  "gap1": {
+   "point": 10.77,
+   "lo": 5.94,
+   "hi": 15.62
+  },
+  "ldp_d07": {
+   "point": -1.656,
+   "lo": -6.612,
+   "hi": 2.411
+  }
+ }
+}

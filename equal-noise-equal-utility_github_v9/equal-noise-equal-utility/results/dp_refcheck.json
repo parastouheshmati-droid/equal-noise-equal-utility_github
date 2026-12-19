@@ -1,0 +1,255 @@
+{
+ "MotionSense": {
+  "envelope": {
+   "frac_fused_lower": 0.0,
+   "max_excess_pp": 10.1,
+   "f1_range": [
+    0.16,
+    0.76
+   ],
+   "diff_pp": {
+    "0.6": [
+     8.3,
+     0.9
+    ],
+    "0.7": [
+     10.1,
+     0.9
+    ]
+   }
+  },
+  "ACC": {
+   "frac_fused_lower": 0.0,
+   "max_excess_pp": 10.1,
+   "f1_range": [
+    0.17,
+    0.76
+   ],
+   "diff_pp": {
+    "0.6": [
+     8.3,
+     0.9
+    ],
+    "0.7": [
+     10.1,
+     0.9
+    ]
+   }
+  },
+  "ATT": {
+   "frac_fused_lower": 0.96,
+   "max_excess_pp": 0.1,
+   "f1_range": [
+    0.16,
+    0.66
+   ],
+   "diff_pp": {
+    "0.6": [
+     -9.7,
+     0.9
+    ]
+   }
+  },
+  "GRV": {
+   "frac_fused_lower": 0.96,
+   "max_excess_pp": 0.2,
+   "f1_range": [
+    0.16,
+    0.75
+   ],
+   "diff_pp": {
+    "0.6": [
+     -2.4,
+     1.1
+    ],
+    "0.7": [
+     -7.0,
+     1.2
+    ]
+   }
+  },
+  "GYR": {
+   "frac_fused_lower": 0.12,
+   "max_excess_pp": 3.2,
+   "f1_range": [
+    0.17,
+    0.73
+   ],
+   "diff_pp": {
+    "0.6": [
+     2.7,
+     0.5
+    ],
+    "0.7": [
+     -2.6,
+     1.0
+    ]
+   }
+  }
+ },
+ "MHEALTH": {
+  "envelope": {
+   "frac_fused_lower": 0.12,
+   "max_excess_pp": 2.7,
+   "f1_range": [
+    0.1,
+    0.83
+   ],
+   "diff_pp": {
+    "0.6": [
+     0.7,
+     2.2
+    ],
+    "0.7": [
+     2.7,
+     2.7
+    ],
+    "0.8": [
+     1.7,
+     3.8
+    ]
+   }
+  },
+  "ANKLE": {
+   "frac_fused_lower": 1.0,
+   "max_excess_pp": -0.1,
+   "f1_range": [
+    0.11,
+    0.75
+   ],
+   "diff_pp": {
+    "0.6": [
+     -5.6,
+     2.2
+    ],
+    "0.7": [
+     -13.3,
+     2.7
+    ]
+   }
+  },
+  "CHEST": {
+   "frac_fused_lower": 0.14,
+   "max_excess_pp": 2.7,
+   "f1_range": [
+    0.11,
+    0.83
+   ],
+   "diff_pp": {
+    "0.6": [
+     0.7,
+     2.2
+    ],
+    "0.7": [
+     2.7,
+     2.7
+    ],
+    "0.8": [
+     1.7,
+     3.8
+    ]
+   }
+  },
+  "ECG": {
+   "frac_fused_lower": 1.0,
+   "max_excess_pp": -7.3,
+   "f1_range": [
+    0.1,
+    0.2
+   ],
+   "diff_pp": {}
+  },
+  "WRIST": {
+   "frac_fused_lower": 1.0,
+   "max_excess_pp": -0.4,
+   "f1_range": [
+    0.11,
+    0.73
+   ],
+   "diff_pp": {
+    "0.6": [
+     -8.8,
+     1.2
+    ],
+    "0.7": [
+     -21.4,
+     4.2
+    ]
+   }
+  }
+ },
+ "UCI-HAR": {
+  "envelope": {
+   "frac_fused_lower": 0.46,
+   "max_excess_pp": 1.1,
+   "f1_range": [
+    0.21,
+    0.83
+   ],
+   "diff_pp": {
+    "0.6": [
+     -0.3,
+     0.6
+    ],
+    "0.7": [
+     0.6,
+     0.8
+    ],
+    "0.8": [
+     -1.1,
+     1.2
+    ]
+   }
+  },
+  "BACC": {
+   "frac_fused_lower": 0.62,
+   "max_excess_pp": 0.4,
+   "f1_range": [
+    0.21,
+    0.62
+   ],
+   "diff_pp": {
+    "0.6": [
+     -9.2,
+     0.4
+    ]
+   }
+  },
+  "GYR": {
+   "frac_fused_lower": 0.74,
+   "max_excess_pp": 0.1,
+   "f1_range": [
+    0.21,
+    0.66
+   ],
+   "diff_pp": {
+    "0.6": [
+     -5.9,
+     0.9
+    ]
+   }
+  },
+  "TACC": {
+   "frac_fused_lower": 0.78,
+   "max_excess_pp": 1.1,
+   "f1_range": [
+    0.21,
+    0.83
+   ],
+   "diff_pp": {
+    "0.6": [
+     -0.3,
+     0.6
+    ],
+    "0.7": [
+     0.6,
+     0.8
+    ],
+    "0.8": [
+     -1.1,
+     1.2
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Equal Noise or Equal Utility? Sizing Local Differential Privacy for Fused Wearable Sensors"
+authors:
+  - family-names: Heshmati
+    given-names: Parastoo
+  - family-names: Moghtadaiee
+    given-names: Vahideh

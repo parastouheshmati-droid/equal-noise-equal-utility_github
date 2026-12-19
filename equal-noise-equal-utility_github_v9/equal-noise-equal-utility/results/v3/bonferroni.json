@@ -1,0 +1,82 @@
+{
+ "MotionSense|ldp|within|GRV": {
+  "point": -7.0,
+  "lo": -17.75,
+  "hi": 1.86
+ },
+ "MotionSense|ldp|within|envelope": {
+  "point": 10.12,
+  "lo": 1.23,
+  "hi": 17.69
+ },
+ "MotionSense|noise|within|GRV": {
+  "point": 3.74,
+  "lo": -2.75,
+  "hi": 10.34
+ },
+ "MotionSense|noise|within|envelope": {
+  "point": 11.19,
+  "lo": 4.95,
+  "hi": 19.84
+ },
+ "MHEALTH|ldp|within|WRIST": {
+  "point": -21.39,
+  "lo": -44.14,
+  "hi": -1.2
+ },
+ "MHEALTH|ldp|within|envelope": {
+  "point": 2.64,
+  "lo": -5.11,
+  "hi": 8.49
+ },
+ "MHEALTH|noise|within|WRIST": {
+  "point": -10.36,
+  "lo": -29.36,
+  "hi": 1.42
+ },
+ "MHEALTH|noise|within|envelope": {
+  "point": 1.99,
+  "lo": -7.14,
+  "hi": 10.24
+ },
+ "UCI-HAR|ldp|within|TACC": {
+  "point": 0.56,
+  "lo": -2.29,
+  "hi": 3.23
+ },
+ "UCI-HAR|ldp|within|envelope": {
+  "point": 0.56,
+  "lo": -2.29,
+  "hi": 3.23
+ },
+ "UCI-HAR|noise|within|TACC": {
+  "point": -1.17,
+  "lo": -3.82,
+  "hi": 1.2
+ },
+ "UCI-HAR|noise|within|envelope": {
+  "point": -1.17,
+  "lo": -3.82,
+  "hi": 1.2
+ },
+ "MotionSense|ldp|cross|GRV": {
+  "point": -1.35,
+  "lo": -8.23,
+  "hi": 4.96
+ },
+ "MotionSense|ldp|cross|envelope": {
+  "point": 6.86,
+  "lo": 0.61,
+  "hi": 15.36
+ },
+ "MotionSense|noise|cross|GRV": {
+  "point": 4.42,
+  "lo": -4.25,
+  "hi": 11.74
+ },
+ "MotionSense|noise|cross|envelope": {
+  "point": 8.67,
+  "lo": 3.92,
+  "hi": 17.41
+ }
+}
